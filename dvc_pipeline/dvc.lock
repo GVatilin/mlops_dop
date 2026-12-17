@@ -1,0 +1,31 @@
+schema: '2.0'
+stages:
+  preprocess:
+    cmd: python preprocess.py
+    deps:
+    - path: input
+      hash: md5
+      md5: 2fe168760c86119279e497b44b9fa739.dir
+      size: 310
+      nfiles: 1
+    - path: preprocess.py
+      hash: md5
+      md5: a089c96fa1b2cfe994867508f3dac684
+      size: 5755
+    params:
+      params.yaml:
+        split.random_seed: 42
+        split.test_cutoff_date: '2018-01-01'
+    outs:
+    - path: ../feature_store/data/customer_features.parquet
+      hash: md5
+      md5: 96876222f1a0a0da2b5a25fa8d7dc7eb
+      size: 29969
+    - path: data/test_fraud.parquet
+      hash: md5
+      md5: c123e77366c08bf2182e670e70aa80d8
+      size: 40381
+    - path: data/train_fraud.parquet
+      hash: md5
+      md5: b21bc5c6c8eb21b107276482ecfa3da1
+      size: 130588

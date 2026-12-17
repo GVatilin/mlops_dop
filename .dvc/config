@@ -1,0 +1,8 @@
+[core]
+    no_scm = True
+    site_cache_dir = .dvc/tmp/site-cache
+    analytics = False
+    check_update = False
+['remote "minio"']
+    url = s3://dvc-storage
+    endpointurl = http://127.0.0.1:9000

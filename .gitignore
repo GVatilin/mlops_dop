@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+catboost_info/
+mlruns/
+mlflow.db
+.dvc/cache/
+.dvc/tmp/
+.dvc/config.local
+dvc_pipeline/data/
+dvc_pipeline/input/*.parquet
+feature_store/data/
+.tools/
